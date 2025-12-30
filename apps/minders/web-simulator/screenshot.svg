@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 415 852" width="415" height="852">
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4285F4"/>
+      <stop offset="100%" style="stop-color:#356AC3"/>
+    </linearGradient>
+    <linearGradient id="fabGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4285F4"/>
+      <stop offset="100%" style="stop-color:#356AC3"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-opacity="0.1"/>
+    </filter>
+    <filter id="fabShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#4285F4" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Phone Frame -->
+  <rect x="0" y="0" width="415" height="852" rx="40" fill="#1a1a2e"/>
+  <rect x="8" y="8" width="399" height="836" rx="32" fill="#F5F5F5"/>
+
+  <!-- Notch -->
+  <rect x="132.5" y="0" width="150" height="30" rx="0" fill="#1a1a2e"/>
+  <path d="M132.5,30 Q132.5,10 152.5,10 L262.5,10 Q282.5,10 282.5,30" fill="#1a1a2e"/>
+
+  <!-- Header -->
+  <rect x="8" y="8" width="399" height="96" rx="32" fill="url(#headerGrad)"/>
+  <rect x="8" y="60" width="399" height="44" fill="url(#headerGrad)"/>
+  <text x="28" y="74" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="bold" fill="white">My Minders</text>
+  <text x="28" y="94" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="rgba(255,255,255,0.8)">8 tasks (1 completed)</text>
+
+  <!-- Section: Pinned -->
+  <text x="24" y="130" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#333">📌 Pinned</text>
+
+  <!-- Minder Card 1 -->
+  <g transform="translate(24, 142)" filter="url(#shadow)">
+    <rect x="0" y="0" width="367" height="90" rx="12" fill="white"/>
+    <rect x="0" y="0" width="4" height="90" rx="2" fill="#EA4335"/>
+    <text x="20" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#333">📌 Review Q4 planning document</text>
+    <rect x="295" y="8" width="60" height="22" rx="11" fill="#E8F0FE"/>
+    <text x="306" y="23" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" fill="#4285F4">In Progress</text>
+    <text x="20" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#666">Go through the quarterly planning doc...</text>
+    <rect x="20" y="58" width="36" height="18" rx="4" fill="#4285F4"/>
+    <text x="26" y="70" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" fill="white">work</text>
+    <rect x="62" y="58" width="58" height="18" rx="4" fill="#F0F0F0"/>
+    <text x="68" y="70" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#666">#planning</text>
+    <text x="270" y="70" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#999">Due: Dec 31</text>
+  </g>
+
+  <!-- Minder Card 2 -->
+  <g transform="translate(24, 240)" filter="url(#shadow)">
+    <rect x="0" y="0" width="367" height="90" rx="12" fill="white"/>
+    <rect x="0" y="0" width="4" height="90" rx="2" fill="#EA4335"/>
+    <text x="20" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#333">📌 Prepare presentation for Monday</text>
+    <rect x="295" y="8" width="60" height="22" rx="11" fill="#E8F0FE"/>
+    <text x="306" y="23" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" fill="#4285F4">In Progress</text>
+    <text x="20" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#666">Create slides for team sync meeting</text>
+    <rect x="20" y="58" width="36" height="18" rx="4" fill="#4285F4"/>
+    <text x="26" y="70" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" fill="white">work</text>
+    <rect x="62" y="58" width="78" height="18" rx="4" fill="#F0F0F0"/>
+    <text x="68" y="70" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#666">#presentation</text>
+    <text x="270" y="70" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#999">Due: Jan 2</text>
+  </g>
+
+  <!-- Section: Active -->
+  <text x="24" y="360" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#333">🔥 Active</text>
+
+  <!-- Minder Card 3 -->
+  <g transform="translate(24, 372)" filter="url(#shadow)">
+    <rect x="0" y="0" width="367" height="82" rx="12" fill="white"/>
+    <rect x="0" y="0" width="4" height="82" rx="2" fill="#EA4335"/>
+    <text x="20" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#333">Fix bug in login flow</text>
+    <rect x="315" y="8" width="40" height="22" rx="11" fill="#E8F0FE"/>
+    <text x="324" y="23" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" fill="#4285F4">New</text>
+    <text x="20" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#666">Users report occasional login failures...</text>
+    <rect x="20" y="54" width="36" height="18" rx="4" fill="#4285F4"/>
+    <text x="26" y="66" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" fill="white">work</text>
+    <rect x="62" y="54" width="36" height="18" rx="4" fill="#F0F0F0"/>
+    <text x="68" y="66" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#666">#bug</text>
+  </g>
+
+  <!-- Minder Card 4 -->
+  <g transform="translate(24, 462)" filter="url(#shadow)">
+    <rect x="0" y="0" width="367" height="82" rx="12" fill="white"/>
+    <rect x="0" y="0" width="4" height="82" rx="2" fill="#FBBC04"/>
+    <text x="20" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#333">Buy groceries</text>
+    <rect x="315" y="8" width="40" height="22" rx="11" fill="#E8F0FE"/>
+    <text x="324" y="23" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" fill="#4285F4">New</text>
+    <text x="20" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#666">Milk, eggs, bread, vegetables, fruits</text>
+    <rect x="20" y="54" width="55" height="18" rx="4" fill="#4285F4"/>
+    <text x="26" y="66" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" fill="white">personal</text>
+    <rect x="81" y="54" width="60" height="18" rx="4" fill="#F0F0F0"/>
+    <text x="87" y="66" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#666">#shopping</text>
+  </g>
+
+  <!-- Minder Card 5 -->
+  <g transform="translate(24, 552)" filter="url(#shadow)">
+    <rect x="0" y="0" width="367" height="82" rx="12" fill="white"/>
+    <rect x="0" y="0" width="4" height="82" rx="2" fill="#34A853"/>
+    <text x="20" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#333">Read "Atomic Habits"</text>
+    <rect x="295" y="8" width="60" height="22" rx="11" fill="#E8F0FE"/>
+    <text x="306" y="23" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" fill="#4285F4">In Progress</text>
+    <text x="20" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#666">Finish reading the book this month</text>
+    <rect x="20" y="54" width="55" height="18" rx="4" fill="#4285F4"/>
+    <text x="26" y="66" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" fill="white">personal</text>
+    <rect x="81" y="54" width="52" height="18" rx="4" fill="#F0F0F0"/>
+    <text x="87" y="66" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#666">#reading</text>
+  </g>
+
+  <!-- Section: Completed -->
+  <text x="24" y="662" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#333">✅ Completed</text>
+
+  <!-- Minder Card 6 (Done) -->
+  <g transform="translate(24, 674)" filter="url(#shadow)">
+    <rect x="0" y="0" width="367" height="70" rx="12" fill="white"/>
+    <rect x="0" y="0" width="4" height="70" rx="2" fill="#FBBC04"/>
+    <text x="20" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#999" text-decoration="line-through">Update resume</text>
+    <rect x="310" y="8" width="45" height="22" rx="11" fill="#E6F4EA"/>
+    <text x="319" y="23" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" fill="#34A853">Done</text>
+    <text x="20" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#999">Add recent projects and skills</text>
+    <rect x="20" y="50" width="55" height="16" rx="4" fill="#4285F4"/>
+    <text x="26" y="62" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="500" fill="white">personal</text>
+  </g>
+
+  <!-- FAB -->
+  <g transform="translate(339, 768)" filter="url(#fabShadow)">
+    <circle cx="28" cy="28" r="28" fill="url(#fabGrad)"/>
+    <text x="28" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="300" fill="white" text-anchor="middle">+</text>
+  </g>
+
+  <!-- Simulator Label -->
+  <text x="207.5" y="870" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#888" text-anchor="middle">Minders App - Web Simulator</text>
+</svg>
